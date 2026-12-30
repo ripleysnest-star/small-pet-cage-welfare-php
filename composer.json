@@ -1,0 +1,15 @@
+{
+  "name": "bruxlings/small-pet-cage-welfare",
+  "description": "Zero-dependency PHP small-pet cage floor area and bar-spacing welfare validator.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://bruxlings.com/pages/cage-checker",
+  "require": {
+    "php": ">=8.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "RipleysNest\\": "src/"
+    }
+  }
+}
